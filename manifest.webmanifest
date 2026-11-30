@@ -1,0 +1,11 @@
+{
+  "name": "Konouz Wood — الحضور والأداء",
+  "short_name": "Konouz Wood",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f2ec",
+  "theme_color": "#25282c",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
